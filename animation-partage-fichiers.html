@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/iconify/3.1.1/iconify.min.js"
+        integrity="sha512-oQ1yQwSEIc9CTcK7pffEyS8fxom2iUWQrALk3j3+wfdSDjQ77EZbzGMGe2ZYmfoC8M9vR47apbS1ZYbW05y/pg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <style>
+        body {
+            background: black;
+        }
+
+        .scene {
+            height: 600px;
+            width: 80%;
+            position: relative;
+            margin-top: 200px;
+            margin-top: 0 auto;
+            display: flex;
+
+        }
+
+        .dossierA {
+            width: 300px;
+            height: 300px;
+            left: 0;
+            position: absolute;
+            text-align: center;
+        }
+        
+
+        .dossierB {
+            width: 200px;
+            height: 200px;
+            right: 0;
+            position: absolute;
+            text-align: center;
+        }
+        .fichier{
+            position: absolute;
+            top: -40px;
+            left: 200px;
+            
+            animation: deplacer 4s ease-in-out infinite ;
+        }
+
+        
+       @keyframes deplacer{
+        0%{
+            top: -20px;
+            left: 100px;
+            opacity: 0;
+         transform: rotate(360deg );
+
+        }
+
+        10%{
+            top: -110px;
+            left: 20%;
+            opacity: 1;
+            transform: rotateY(-90deg);
+
+        }
+        40%{
+            top: -190px;
+            left: calc(100% - 120px);
+         transform: rotateX(-180deg);   
+            opacity: 1;
+        }
+
+
+        80%{
+            top: -120px;
+            opacity: 1;
+            transform: rotateX(90deg);
+            transform: rotateY(360deg);
+        }
+        100%{
+            top: -20px;
+            left: calc(100% - 120px);
+            opacity: 0;
+           transform: rotate(360deg );
+        }
+       }
+    </style>
+</head>
+
+<body>
+    <div class="scene">
+        <div class="dossierA"><svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 48 48">
+                <path fill="#ffa000" d="M40 12H22l-4-4H8c-2.2 0-4 1.8-4 4v8h40v-4c0-2.2-1.8-4-4-4" />
+                <path fill="#ffca28"
+                    d="M40 12H8c-2.2 0-4 1.8-4 4v20c0 2.2 1.8 4 4 4h32c2.2 0 4-1.8 4-4V16c0-2.2-1.8-4-4-4" />
+            </svg></div>
+
+
+
+
+
+        <div class="fichier"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="158" viewBox="0 0 384 512">
+                <path fill="#fff"
+                    d="M224 136V0H24C10.7 0 0 10.7 0 24v464c0 13.3 10.7 24 24 24h336c13.3 0 24-10.7 24-24V160H248c-13.2 0-24-10.8-24-24m64 236c0 6.6-5.4 12-12 12H108c-6.6 0-12-5.4-12-12v-8c0-6.6 5.4-12 12-12h168c6.6 0 12 5.4 12 12zm0-64c0 6.6-5.4 12-12 12H108c-6.6 0-12-5.4-12-12v-8c0-6.6 5.4-12 12-12h168c6.6 0 12 5.4 12 12zm0-72v8c0 6.6-5.4 12-12 12H108c-6.6 0-12-5.4-12-12v-8c0-6.6 5.4-12 12-12h168c6.6 0 12 5.4 12 12m96-114.1v6.1H256V0h6.1c6.4 0 12.5 2.5 17 7l97.9 98c4.5 4.5 7 10.6 7 16.9" />
+            </svg></div>
+
+
+
+
+
+
+
+        <div class="dossierB"><svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 48 48">
+                <path fill="#ffa000" d="M40 12H22l-4-4H8c-2.2 0-4 1.8-4 4v8h40v-4c0-2.2-1.8-4-4-4" />
+                <path fill="#ffca28"
+                    d="M40 12H8c-2.2 0-4 1.8-4 4v20c0 2.2 1.8 4 4 4h32c2.2 0 4-1.8 4-4V16c0-2.2-1.8-4-4-4" />
+            </svg></div>
+
+    </div>
+</body>
+
+</html>
